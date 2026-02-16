@@ -1,0 +1,11 @@
+{
+  "data_file": "data/ohlc_clean.csv",
+  "timezone": "Asia/Kolkata",
+  "start_equity": 100000,
+  "regime_classifier": {
+    "lookback_vol": 20,
+    "atr_window": 14,
+    "trend_ma": 50
+  },
+  "strategies": {}
+}
